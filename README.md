@@ -34,4 +34,4 @@ npm run dev
 
 ## File unduhan
 
-File IPA ada di `public/downloads/`. Sideloadly diunduh pengguna dari https://sideloadly.io. Untuk versi baru, ganti filenya lalu perbarui teks versi dan ukuran di `app/page.tsx`.
+File APK (Android 1.0.0) dan IPA ada di `public/downloads/`. Link versi web ada di konstanta `WEB_APP` pada `app/page.tsx`. APK berukuran 113 MB; beberapa hosting/Git menolak file di atas 100 MB. Sideloadly diunduh pengguna dari https://sideloadly.io. Untuk versi baru, ganti filenya lalu perbarui teks versi dan ukuran di `app/page.tsx`.
