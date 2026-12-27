@@ -34,4 +34,17 @@ npm run dev
 
 ## File unduhan
 
-File APK (Android 1.0.0) dan IPA ada di `public/downloads/`. Link versi web ada di konstanta `WEB_APP` pada `app/page.tsx`. APK berukuran 113 MB; beberapa hosting/Git menolak file di atas 100 MB. Sideloadly diunduh pengguna dari https://sideloadly.io. Untuk versi baru, ganti filenya lalu perbarui teks versi dan ukuran di `app/page.tsx`.
+File APK Android tetap disimpan lokal di `public/downloads/SakuRapi.apk`, tetapi sengaja dikecualikan dari Git karena ukurannya melebihi batas 100 MB GitHub. Website mengambil APK dari GitHub Releases melalui URL unduhan rilis terbaru. IPA tetap disajikan dari folder `public/downloads/` seperti sebelumnya. Sideloadly diunduh pengguna dari https://sideloadly.io.
+
+### Menerbitkan APK Android
+
+1. Buka repository GitHub: https://github.com/reyhanmegan86/sakurapi-website.
+2. Buka **Releases** lalu pilih **Create a new release** (atau buka https://github.com/reyhanmegan86/sakurapi-website/releases/new).
+3. Buat tag, misalnya `v1.0.0`, dan judul `SakuRapi v1.0.0`.
+4. Pada bagian **Attach binaries**, unggah `public/downloads/SakuRapi.apk` dari komputer.
+5. Pastikan nama file yang diunggah tepat `SakuRapi.apk`, lalu pilih **Publish release**.
+6. Tombol Android di website otomatis mengarah ke file APK pada release terbaru. URL yang dipakai adalah `https://github.com/reyhanmegan86/sakurapi-website/releases/latest/download/SakuRapi.apk`.
+
+Untuk versi aplikasi berikutnya, unggah APK baru dengan nama yang sama ke release baru dan naikkan tag (misalnya `v1.0.1`). Perbarui teks versi/ukuran pada daftar `downloads` di `app/page.tsx` bila diperlukan.
+
+**Penting:** `.gitignore` mencegah APK masuk ke commit baru, tetapi tidak menghapus APK dari commit Git yang sudah pernah dibuat. Jika push masih ditolak karena riwayat commit lama berisi APK, ikuti langkah pembersihan riwayat Git yang diberikan secara terpisah sebelum push ulang.

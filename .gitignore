@@ -3,3 +3,6 @@ node_modules
 out
 .env*
 .DS_Store
+
+# APK besar diunggah melalui GitHub Releases, bukan Git biasa
+public/downloads/SakuRapi.apk
